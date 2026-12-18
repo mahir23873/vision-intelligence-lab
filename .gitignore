@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Vision Intelligence Lab: datasets, model weights, experiment tracking
+/data/
+*.pt
+*.pth
+mlruns/
